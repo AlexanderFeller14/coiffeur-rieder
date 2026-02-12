@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-base: 8 30 39;
+  --color-surface: 14 49 62;
+  --color-ink: 232 246 252;
+  --color-muted: 170 196 206;
+  --color-brand: 9 116 121;
+  --color-accent: 239 172 102;
+}
+
+* {
+  border-color: rgb(255 255 255 / 0.08);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgb(9 116 121 / 0.28), transparent 45%),
+    radial-gradient(circle at 85% 0%, rgb(239 172 102 / 0.2), transparent 40%),
+    linear-gradient(180deg, rgb(8 30 39), rgb(6 22 30));
+  color: rgb(var(--color-ink));
+  font-family: "Avenir Next", "Nunito Sans", "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Iowan Old Style", "Baskerville", "Times New Roman", serif;
+}
+
+a,
+button,
+input,
+textarea {
+  outline-color: rgb(var(--color-accent));
+}
